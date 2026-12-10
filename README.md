@@ -18,6 +18,11 @@ I turn raw data into insights using SQL, Power BI, and Python.
 - **Machine Learning:** Scikit-Learn, Logistic Regression, Decision Tree, Random Forest
 - **Apps:** Streamlit
 
+## 🚀 Featured project
+
+**[Campus Companion](https://github.com/aljarrah-mohammad/campus-companion)**: graduation project analysing 80,000 student records, with a Random Forest model and a Streamlit study-planner app. Includes an honest evaluation of the model's limits.
+
+
 ## 🎓 Education and training
 
 - B.Sc. in Computer Information Systems, Yarmouk University (2026)
