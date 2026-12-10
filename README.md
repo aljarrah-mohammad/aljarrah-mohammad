@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Mohammad Radwan Aljarrah 👋
 
-<!--
-**aljarrah-mohammad/aljarrah-mohammad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analytics trainee | Computer Information Systems graduate** based in Jordan.
 
-Here are some ideas to get you started:
+I turn raw data into insights using SQL, Power BI, and Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I'm doing now
+
+- Data Science & Analytics trainee at Luminus Technical University College (LTUC)
+- Building machine learning pipelines and BI dashboards
+- Improving my English and working toward the PL-300 certification
+
+## 🛠 Skills
+
+- **Data Analysis & BI:** Power BI, DAX, Tableau, data cleaning, EDA, dashboard design
+- **Databases:** SQL (CTEs, window functions, joins, stored procedures), SQLite, 3NF and Star Schema modeling
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn, Plotly
+- **Machine Learning:** Scikit-Learn, Logistic Regression, Decision Tree, Random Forest
+- **Apps:** Streamlit
+
+## 🎓 Education and training
+
+- B.Sc. in Computer Information Systems, Yarmouk University (2026)
+- Fundamentals of Deep Learning, NVIDIA Deep Learning Institute (2026)
+- Data Science and SQL tracks, DataCamp (2025)
+
+## 📫 Contact
+
+- LinkedIn: [Mohammad Aljarrah](https://www.linkedin.com/in/mohammed-aljarrah-27a622243)
+- Email: aljarrahmohamad7@gmail.com
