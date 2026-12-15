@@ -18,10 +18,10 @@ I turn raw data into insights using SQL, Power BI, and Python.
 - **Machine Learning:** Scikit-Learn, Logistic Regression, Decision Tree, Random Forest
 - **Apps:** Streamlit
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
-**[Campus Companion](https://github.com/aljarrah-mohammad/campus-companion)**: graduation project analysing 80,000 student records, with a Random Forest model and a Streamlit study-planner app. Includes an honest evaluation of the model's limits.
-
+- **[Campus Companion](https://github.com/aljarrah-mohammad/campus-companion)**: graduation project analysing 80,000 student records, with a Random Forest model and a Streamlit study-planner app. Includes an honest evaluation of the model's limits.
+- **[NYC Taxi Dashboard](https://github.com/aljarrah-mohammad/nyc-taxi-powerbi-dashboard)**: Power BI report on NYC yellow-taxi trips, 2019 vs 2020, with Power Query cleaning, a star-schema model and DAX measures (built together with a colleague).
 
 ## 🎓 Education and training
 
